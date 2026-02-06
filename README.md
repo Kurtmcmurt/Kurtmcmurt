@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+My name is Kurtis Rogers and I'm a Software Engineer based in Bristol, UK.
+
+I'm currently on the lookout for a job. Check out my CV here:
+https://docs.google.com/document/d/1gAEWDdSs0BjWWMU-GtNehQqGVLNzoE5h12ZatL2RLdY/edit?usp=sharing
+
 <!--
 **Kurtmcmurt/Kurtmcmurt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
